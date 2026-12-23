@@ -187,7 +187,7 @@ class GithubClient(object):
             headers=self.headers(
                 {"Accept": "application/vnd.github.antiope-preview+json"}
             ),
-            params={},
+            params={"per_page": 100},
         )
         resp.raise_for_status()
         return resp.json()
